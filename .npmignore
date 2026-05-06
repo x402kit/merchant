@@ -1,0 +1,17 @@
+# Tests are excluded from the published tarball — see `files` in package.json
+src/**/*.test.ts
+
+# Local / build artefacts
+.turbo/
+.tsbuildinfo
+*.log
+node_modules/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Repo-internal docs not relevant to consumers
+CLAUDE.md
+.github-template/
