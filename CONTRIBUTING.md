@@ -41,7 +41,7 @@ After `1.0.0`, breaking changes are major-version bumps only.
 
 ## Reporting security issues
 
-For security-relevant issues, please email security@x402kit.dev rather than opening a public issue.
+For security-relevant issues, please email contact@k0yote.dev rather than opening a public issue.
 
 ## License
 
